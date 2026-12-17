@@ -68,7 +68,7 @@ const socials: Social[] = [
     { label: "X", href: "https://x.com/miheer_27", Icon: Twitter },
     { label: "Email", href: "mailto:miheergokhale24@gmail.com", Icon: Mail },
     {label: "Leetcode", href: "https://leetcode.com/u/Miheer_Gokhale/", Icon: Leetcode},
-    {label: "Resume", href: "https://drive.google.com/file/d/1fp2X-XOpx9Cpg1ekHZWJJF0xXEyXk-Nz/view?usp=sharing", Icon: Resume}
+    {label: "Resume", href: "https://drive.google.com/file/d/1OsFU56GSeUvcx76sZP1n9Yc4KoxSu5ko/view?usp=drive_link", Icon: Resume}
 ]
 
 export const Social = ({className}: {className?: string}) => {
